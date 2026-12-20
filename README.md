@@ -12,46 +12,48 @@
   <img src="https://img.shields.io/github/stars/youngman05?affiliations=OWNER&style=flat-square&color=1e3a8a&label=Stars" alt="Total Stars" />
 </p>
 
+**English** | [简体中文](./README_ZH.md)
+
 </div>
 
 ---
 
-## About Me · 关于我
+## About Me
 
-- **Who / 身份**：Student at Xi'an Jiaotong-Liverpool University (XJTLU) · 西交利物浦大学在读学生
-- **Focus / 方向**：Quadruped robotics & navigation (ROS 2 / SLAM / Simulation), multi-agent coding workflows, and lightweight cross-platform tools · 四足机器人导航与仿真、多智能体编程工作流、轻量跨端实用工具
-- **Goal / 目标**：Build reproducible engineering projects and contribute back to the open-source community · 构建可复现的工程项目，在开源社区中持续学习与贡献
-
----
-
-## Featured Projects · 精选项目
-
-### Robotics & Simulation · 机器人与仿真
-
-| Repository / 项目 | Overview / 简介 | Stack / 技术栈 | License |
-| :--- | :--- | :--- | :---: |
-| **[Quadruped-Robot-Competition-Industrial-inspection-and-navigation](https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation)**<br>![Stars](https://img.shields.io/github/stars/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation?style=flat-square&color=0284c7) | Industrial inspection & manipulation full-stack for quadruped robot competition (Lite3 + Xavier NX + D455).<br>面向足式机器人赛事的工业巡检与抓放全栈工程（绝影 Lite3）。 | `ROS 2 Foxy` `Nav2` `cuVSLAM` `YOLO` `Python` `C++` | MIT |
-| **[go2_fastlio2_nav2_museum](https://github.com/youngman05/go2_fastlio2_nav2_museum)**<br>![Stars](https://img.shields.io/github/stars/youngman05/go2_fastlio2_nav2_museum?style=flat-square&color=0284c7) | ROS 2 Humble monorepo for Unitree Go2 indoor museum guidance with LiDAR-inertial odometry.<br>面向 Unitree Go2 室内展馆导览的激光惯性里程计与导航工程。 | `ROS 2 Humble` `FAST-LIO2` `Nav2` `Livox MID360` | Apache-2.0 |
-| **[Bajie-Robot](https://github.com/youngman05/Bajie-Robot)**<br>![Stars](https://img.shields.io/github/stars/youngman05/Bajie-Robot?style=flat-square&color=0284c7) | Competition entry featuring kinematics, RViz visualization, and Isaac Sim 4.5 touch verification.<br>八界杯参赛作品：运动学解算、RViz 可视化与 Isaac Sim 物理触碰验证。 | `ROS 2 Humble` `Isaac Sim 4.5` `URDF` `RViz` `Python` | Apache-2.0 |
-
-### AI Workflow & Cross-Platform Tools · AI 工具与跨端应用
-
-| Repository / 项目 | Overview / 简介 | Stack / 技术栈 | License |
-| :--- | :--- | :--- | :---: |
-| **[agent-foreman](https://github.com/youngman05/agent-foreman)**<br>![Stars](https://img.shields.io/github/stars/youngman05/agent-foreman?style=flat-square&color=0284c7) | Zero-dependency Architect-Worker AI dispatch & verification console for coding agents.<br>零第三方依赖的“强脑总控 + 快手施工”契约式 AI 编程调度与验收台。 | `Python 3.9+` `Multi-Agent` `Agent Skill` | MIT |
-| **[JustSayIt](https://github.com/youngman05/JustSayIt)**<br>![Stars](https://img.shields.io/github/stars/youngman05/JustSayIt?style=flat-square&color=0284c7) | Android + Windows Bluetooth (RFCOMM) voice & text input bridge without Wi-Fi.<br>免 Wi-Fi 的手机语音编辑、电脑蓝牙直输桥接工具（已发布 v0.3.0）。 | `Flutter` `Dart` `Python` `Kotlin` `RFCOMM` | MIT |
-
-### Study Resources · 课程与开源资料
-
-| Repository / 项目 | Overview / 简介 | Stack / 技术栈 | License |
-| :--- | :--- | :--- | :---: |
-| **[MEC204-Open-book-resource](https://github.com/youngman05/MEC204-Open-book-resource)**<br>![Stars](https://img.shields.io/github/stars/youngman05/MEC204-Open-book-resource?style=flat-square&color=0284c7) | XJTLU MEC204 Mechanical Engineering Design open-book exam review notes & slide booklet.<br>西交利物浦大学 MEC204 机械工程设计开卷考试复习资料与课件合集。 | `XeLaTeX` `PDF` `Python` | CC BY 4.0 |
+- **Who**: Student at Xi'an Jiaotong-Liverpool University (XJTLU)
+- **Focus**: Quadruped robotics and navigation (ROS 2 / SLAM / Simulation), multi-agent coding workflows, and lightweight cross-platform utilities
+- **Goal**: Build reproducible engineering projects and contribute to the open-source community
 
 ---
 
-## Tech Stack · 技术栈
+## Featured Projects
 
-**Robotics & Simulation · 机器人与仿真**
+### Robotics & Simulation
+
+| Repository | Overview | Stack | License |
+| :--- | :--- | :--- | :---: |
+| **[Quadruped-Robot-Competition-Industrial-inspection-and-navigation](https://github.com/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation)**<br>![Stars](https://img.shields.io/github/stars/youngman05/Quadruped-Robot-Competition-Industrial-inspection-and-navigation?style=flat-square&color=0284c7) | Industrial inspection and manipulation full-stack for quadruped robot competition (Lite3 + Xavier NX + D455). | `ROS 2 Foxy` `Nav2` `cuVSLAM` `YOLO` `Python` `C++` | MIT |
+| **[go2_fastlio2_nav2_museum](https://github.com/youngman05/go2_fastlio2_nav2_museum)**<br>![Stars](https://img.shields.io/github/stars/youngman05/go2_fastlio2_nav2_museum?style=flat-square&color=0284c7) | ROS 2 Humble monorepo for Unitree Go2 indoor museum guidance with LiDAR-inertial odometry. | `ROS 2 Humble` `FAST-LIO2` `Nav2` `Livox MID360` | Apache-2.0 |
+| **[Bajie-Robot](https://github.com/youngman05/Bajie-Robot)**<br>![Stars](https://img.shields.io/github/stars/youngman05/Bajie-Robot?style=flat-square&color=0284c7) | Competition entry featuring kinematics, RViz visualization, and Isaac Sim 4.5 touch verification. | `ROS 2 Humble` `Isaac Sim 4.5` `URDF` `RViz` `Python` | Apache-2.0 |
+
+### AI Workflow & Cross-Platform Tools
+
+| Repository | Overview | Stack | License |
+| :--- | :--- | :--- | :---: |
+| **[agent-foreman](https://github.com/youngman05/agent-foreman)**<br>![Stars](https://img.shields.io/github/stars/youngman05/agent-foreman?style=flat-square&color=0284c7) | Zero-dependency Architect-Worker AI dispatch and verification console for coding agents. | `Python 3.9+` `Multi-Agent` `Agent Skill` | MIT |
+| **[JustSayIt](https://github.com/youngman05/JustSayIt)**<br>![Stars](https://img.shields.io/github/stars/youngman05/JustSayIt?style=flat-square&color=0284c7) | Android and Windows Bluetooth (RFCOMM) voice and text input bridge without Wi-Fi (v0.3.0). | `Flutter` `Dart` `Python` `Kotlin` `RFCOMM` | MIT |
+
+### Study Resources
+
+| Repository | Overview | Stack | License |
+| :--- | :--- | :--- | :---: |
+| **[MEC204-Open-book-resource](https://github.com/youngman05/MEC204-Open-book-resource)**<br>![Stars](https://img.shields.io/github/stars/youngman05/MEC204-Open-book-resource?style=flat-square&color=0284c7) | XJTLU MEC204 Mechanical Engineering Design open-book exam review notes and slide booklet. | `XeLaTeX` `PDF` `Python` | CC BY 4.0 |
+
+---
+
+## Tech Stack
+
+**Robotics & Simulation**
 
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Nav2](https://img.shields.io/badge/Nav2-1E3A8A?style=flat-square)
@@ -60,7 +62,7 @@
 ![FAST-LIO2](https://img.shields.io/badge/FAST--LIO2-0F766E?style=flat-square)
 ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=0f172a)
 
-**Languages & Platforms · 语言与平台**
+**Languages & Platforms**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -71,7 +73,7 @@
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/XeLaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
-**Hardware & Sensors · 硬件与传感器**
+**Hardware & Sensors**
 
 ![Jetson Xavier NX](https://img.shields.io/badge/Jetson_Xavier_NX-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Unitree Go2](https://img.shields.io/badge/Unitree_Go2-334155?style=flat-square)
@@ -81,7 +83,7 @@
 
 ---
 
-## GitHub Stats · GitHub 统计
+## GitHub Stats
 
 <div align="center">
 
