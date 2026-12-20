@@ -42,6 +42,7 @@
 | :--- | :--- | :--- | :---: |
 | **[agent-foreman](https://github.com/youngman05/agent-foreman)**<br>![Stars](https://img.shields.io/github/stars/youngman05/agent-foreman?style=flat-square&color=0284c7) | Zero-dependency Architect-Worker AI dispatch and verification console for coding agents. | `Python 3.9+` `Multi-Agent` `Agent Skill` | MIT |
 | **[JustSayIt](https://github.com/youngman05/JustSayIt)**<br>![Stars](https://img.shields.io/github/stars/youngman05/JustSayIt?style=flat-square&color=0284c7) | Android and Windows Bluetooth (RFCOMM) voice and text input bridge without Wi-Fi (v0.3.0). | `Flutter` `Dart` `Python` `Kotlin` `RFCOMM` | MIT |
+| **[clipshot](https://github.com/youngman05/clipshot)**<br>![Stars](https://img.shields.io/github/stars/youngman05/clipshot?style=flat-square&color=0284c7) | Android/HarmonyOS and Windows Bluetooth (RFCOMM) screenshot-to-clipboard sync for note-taking apps like TouchNotes (v2.0.0). | `Java` `Python` `RFCOMM` `Android` `Windows` | MIT |
 
 ### Study Resources
 

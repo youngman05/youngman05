@@ -39,6 +39,7 @@
 | :--- | :--- | :--- | :---: |
 | **[agent-foreman](https://github.com/youngman05/agent-foreman)**<br>![获赞](https://img.shields.io/github/stars/youngman05/agent-foreman?style=flat-square&color=0284c7&label=%E8%8E%B7%E8%B5%9E) | 零第三方依赖的“强脑总控 + 快手施工”契约式 AI 编程调度与验收台。 | `Python 3.9+` `Multi-Agent` `Agent Skill` | MIT |
 | **[JustSayIt](https://github.com/youngman05/JustSayIt)**<br>![获赞](https://img.shields.io/github/stars/youngman05/JustSayIt?style=flat-square&color=0284c7&label=%E8%8E%B7%E8%B5%9E) | 免 Wi-Fi 的 Android + Windows 蓝牙（RFCOMM）语音与文字直输桥接工具（已发布 v0.3.0）。 | `Flutter` `Dart` `Python` `Kotlin` `RFCOMM` | MIT |
+| **[clipshot](https://github.com/youngman05/clipshot)**<br>![获赞](https://img.shields.io/github/stars/youngman05/clipshot?style=flat-square&color=0284c7&label=%E8%8E%B7%E8%B5%9E) | 纯蓝牙（RFCOMM）的 Windows 截图秒传平板剪贴板工具，专为享做笔记长按粘贴设计（v2.0.0）。 | `Java` `Python` `RFCOMM` `Android` `Windows` | MIT |
 
 ### 课程与开源资料
 
